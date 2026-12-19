@@ -2,6 +2,10 @@
 
 A small educational social-feed app that shows how Kafka events can drive live popularity rankings. It uses Node.js, Express, KafkaJS, Socket.IO, and plain HTML/CSS/JavaScript. The five posts are mock data; no database, Docker, React, or Hadoop is involved.
 
+## About
+Real-time social media trend tracking using Apache Kafka,
+Node.js, Express, and Socket.IO.
+
 ## What you need
 
 - [Node.js](https://nodejs.org/en/download) 20 or newer, including npm.
