@@ -1,0 +1,18 @@
+{
+  "name": "kafka-trends-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small real-time social media trend tracker powered by Kafka",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

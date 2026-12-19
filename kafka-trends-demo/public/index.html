@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kafka Trends Demo</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Kafka Trends Demo home"><span class="brand-mark">k</span> kafka<span class="brand-light">social</span></a>
+        <div class="topbar-right"><span class="demo-pill">EDUCATIONAL DEMO</span><span id="connection" class="connection">Connecting…</span></div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="feed" aria-labelledby="feed-title">
+        <div class="intro">
+          <div class="eyebrow">THE LIVE FEED <span class="eyebrow-line"></span> 01 / 02</div>
+          <h1 id="feed-title">See what’s <em>happening.</em></h1>
+          <p>Five stories. One live stream of views. Click a post and watch the rankings move in real time.</p>
+        </div>
+        <div class="feed-heading"><h2>Community posts</h2><span>5 POSTS</span></div>
+        <div id="posts" class="posts" aria-live="polite"><p class="loading">Loading posts…</p></div>
+      </section>
+
+      <aside class="sidebar" aria-label="Live analytics">
+        <section class="panel trending-panel" aria-labelledby="trending-title">
+          <div class="panel-heading"><span class="panel-icon">↗</span><span class="live-tag"><span class="live-dot"></span> LIVE</span></div>
+          <h2 id="trending-title">Trending <em>posts.</em></h2>
+          <p class="panel-subtitle">Ranked by views consumed from Kafka.</p>
+          <ol id="trending" class="trending-list"><li class="empty">Waiting for the live feed…</li></ol>
+        </section>
+
+        <section class="panel activity-panel" aria-labelledby="activity-title">
+          <div class="section-label"><span class="live-dot"></span> THE ACTIVITY STREAM</div>
+          <h2 id="activity-title">Incoming events</h2>
+          <ul id="events" class="events-list" aria-live="polite"><li class="empty">Views will appear here as they arrive.</li></ul>
+          <button id="simulate" class="simulate-button" type="button">▶ <span>Simulate random activity</span></button>
+          <p class="helper">Sends a random post view roughly every second. Click again to stop.</p>
+        </section>
+
+        <div class="architecture-note"><span class="note-icon">⚡</span><p><strong>Behind the scenes</strong><br>Browser → Express → Kafka → Consumer → Socket.IO → Everyone</p></div>
+      </aside>
+    </main>
+
+    <footer class="footer"><span>KAFKA TRENDS DEMO</span><span>A small experiment in real-time data.</span></footer>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
